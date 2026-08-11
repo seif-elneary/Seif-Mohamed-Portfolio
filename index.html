@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seif Mohamed Elneary</title>
+    <link rel="stylesheet" href="stayle.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:wght@300..800&family=Playfair+Display:wght@400..900&family=Unbounded:wght@200..900&family=JetBrains+Mono:wght@400..800&family=Cairo:wght@300..900&family=Tajawal:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+</head>
+
+<body>
+    <!-- code-rain background layer -->
+    <canvas id="code-rain"></canvas>
+
+    <div id="loading-screen">
+        <div class="loading-content">
+            <i class="fa-solid fa-laptop-code fa-5x main-icon hidden"></i>
+
+            <h1 id="loading-text" class="hidden">MY PROFILE</h1>
+
+            <div class="sub-icons">
+                <i class="fa-brands fa-github fa-2x hidden"></i>
+                <i class="fa-solid fa-code fa-2x hidden"></i>
+                <i class="fa-solid fa-user fa-2x hidden"></i>
+            </div>
+
+            <h2 id="designer-text" class="hidden">Designed by Seif Mohamed Elneary</h2>
+        </div>
+    </div>
+
+    <!-- floating controls: dark mode + language -->
+    <div id="ui-controls">
+        <button id="theme-toggle" type="button" aria-label="Toggle dark mode">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="lang-toggle" type="button" aria-label="Toggle language">
+            <span class="lang-code">AR</span>
+        </button>
+    </div>
+
+    <div id="main-page">
+    <header class="header-list">
+        <div class="div-list ">
+            <ul class="ul-list">
+                <li class="active">
+                    <i class="fa-regular fa-house"></i>
+                    <a href="#home"><span class="i18n" data-en="Home" data-ar="الرئيسية">Home</span></a>
+                </li>
+                <li>
+                    <i class="fa-regular fa-address-card"></i>
+                    <a href="#about"><span class="i18n" data-en="About" data-ar="نبذة عني">About</span></a>
+                </li>
+                <li>
+                    <i class="fa-solid fa-chart-simple"></i>
+                    <a href="#skills"><span class="i18n" data-en="Skills" data-ar="المهارات">Skills</span></a>
+                </li>
+                <li>
+                    <i class="fa-regular fa-folder-open"></i>
+                    <a href="#project"><span class="i18n" data-en="Projects" data-ar="المشاريع">Projects</span></a>
+                </li>
+                <li>
+                    <i class="fa-solid fa-code"></i>
+                    <a href="#services"><span class="i18n" data-en="Services" data-ar="الخدمات">services</span></a>
+                </li>
+                <li>
+                    <i class="fa-regular fa-envelope"></i>
+                    <a href="#contact"><span class="i18n" data-en="Contact" data-ar="تواصل">Contact</span></a>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <!-- home -->
+    <section class="home" id="home">
+        <p class="home-p">
+            <span class="home-s">. </span><span class="i18n" data-en="Available for freelance work" data-ar="متاح للعمل الحر">Available for freelance work</span>
+        </p>
+        <div class="home-container" data-reveal="up">
+            <div class="info-home">
+                <h1 class="i18n" data-en="Hi, I'm Seif Mohamed Elneary" data-ar="أهلاً، أنا سيف محمد النيري">Hi, I'm Seif Mohamed Elneary</h1>
+                <h3></h3>
+                <div class="info-p">
+                    <p class="i18n" data-en="I'm a junior frontend developer passionate about building clean," data-ar="مطور فرونت إند مبتدئ شغوف ببناء واجهات نظيفة،">I'm a junior frontend developer passionate about building clean, </p>
+                    <p class="i18n" data-en="responsive, and user-friendly web experiences. I work mainly with" data-ar="متجاوبة وسهلة الاستخدام. بشتغل بشكل أساسي بـ">responsive, and user-friendly web experiences. I work mainly with </p>
+                    <p class="i18n" data-en="HTML, CSS, JavaScript, Bootstrap, and Git/GitHub" data-ar="HTML وCSS وJavaScript وBootstrap وGit/GitHub">HTML, CSS, JavaScript, Bootstrap, and Git/GitHub</p>
+                </div>
+                <div class="info-p2">
+                    <p><i class="fa-solid fa-location-dot"></i> <span class="i18n" data-en="Based in Kafr El Sheikh, Egypt" data-ar="مقيم في كفر الشيخ، مصر">Based in Kafr El Sheikh, Egypt</span></p>
+                    <p><i class="fa-solid fa-briefcase"></i> <span class="i18n" data-en="Available Now" data-ar="متاح الآن">Available Now</span></p>
+                </div>
+                <div class="btnn">
+                    <button class="btn-home1"><i class="fa-solid fa-arrow-right"></i> <span class="i18n" data-en="Hire Me" data-ar="وظّفني">Hire Me</span></button>
+                    <a class="btn-home2" href="assets/Seif_Mohamed_Elneary_CV.pdf" download="Seif_Mohamed_Elneary_CV.pdf"><i class="fa-solid fa-download"></i> <span class="i18n" data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span></a>
+                </div>
+                <div class="hhr">
+                    <hr>
+                </div>
+                <div class="follow">
+                    <p class="followw i18n" data-en="Follow me:" data-ar="تابعني:">Follow me:</p>
+                    <ul>
+                        <li><a href="https://github.com/seif-elneary" target="_blank"><i class="fa-brands fa-github"></i></a></li>
+                        <li><a href="https://x.com/SeifElnearl22" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/eng-seif-mohamed-elneary-b58317408/" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+                        <li><a href="https://www.instagram.com/seif_elneary224/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <img src="images/img2.jpg" alt="Seif Mohamed Elneary">
+        </div>
+    </section>
+    <!-- fine home  -->
+    <section class="about" id="about">
+        <p class="i18n" data-en="ABOUT ME" data-ar="نبذة عني">ABOUT ME</p>
+        <div class="title">
+            <h1 class="i18n" data-en="Building Meaningful" data-ar="بأبني تجارب رقمية">Building Meaningful</h1>
+            <h1 class="i18n" data-en="Digital Experiences" data-ar="ذات معنى وقيمة">Digital Experiences</h1>
+        </div>
+        <div class="hrrr">
+            <hr>
+        </div>
+        <div class="about-container" data-reveal="left">
+            <div class="info-about">
+                <div class="about-info">
+                    <p class="i18n" data-en="I'm Seif Mohamed Elneary, a junior frontend developer passionate about building clean, responsive, and user-friendly web experiences.<br>I work mainly with HTML, CSS, JavaScript, Bootstrap, and Git/GitHub — turning ideas into modern websites <br> and improving user interfaces along the way." data-ar="أنا سيف محمد النيري، مطور فرونت إند مبتدئ شغوف ببناء واجهات نظيفة ومتجاوبة وسهلة الاستخدام.<br>بشتغل بشكل أساسي بـ HTML وCSS وJavaScript وBootstrap وGit/GitHub — بحوّل الأفكار لمواقع عصرية <br> وبطوّر واجهات المستخدم باستمرار.">
+                        I'm Seif Mohamed Elneary, a junior frontend developer passionate about building clean, responsive, and user-friendly web experiences.
+                        <br>I work mainly with HTML, CSS, JavaScript, Bootstrap, and Git/GitHub — turning ideas into modern websites <br> and improving user interfaces along the way.
+                    </p>
+                    <p class="i18n" data-en="I'm still growing as a developer, but I'm focused on writing clean code, creating responsive designs, <br> and building real-world projects.<br>I believe in continuous learning, attention to detail, and the power of clean, meaningful design" data-ar="لسه بتطور كمبرمج، لكن تركيزي على كتابة كود نظيف وتصميم واجهات متجاوبة <br> وبناء مشاريع حقيقية.<br>بؤمن بالتعلم المستمر والاهتمام بالتفاصيل وقوة التصميم البسيط وذو المعنى">
+                        I'm still growing as a developer, but I'm focused on writing clean code, creating responsive designs, <br> and building real-world projects.
+                        <br>I believe in continuous learning, attention to detail, and the power of clean, meaningful design
+                    </p>
+                </div>
+                <h2 class="i18n" data-en="What Drives Me" data-ar="اللي بيحمّسني">What Drives Me</h2>
+                <div class="card">
+                    <div class="c1">
+                        <h3><i class="fa-solid fa-code"></i> <span class="i18n" data-en="Languoges" data-ar="اللغات">Languoges</span></h3>
+                        <p>HTML,CSS,JavaScript,Bootstrap,Git</p>
+                    </div>
+                    <div class="c1">
+                        <h3><i class="fa-solid fa-graduation-cap"></i> <span class="i18n" data-en="Education" data-ar="التعليم">Education</span></h3>
+                        <p class="i18n" data-en="WE School – Kafr El Sheikh, Programming & Web Development" data-ar="مدرسة WE – كفر الشيخ، البرمجة وتطوير الويب">WE School – Kafr El Sheikh, Programming & Web Development</p>
+                    </div>
+                    <div class="c1">
+                        <h3><i class="fa-solid fa-folder-open"></i> <span class="i18n" data-en="Projects" data-ar="المشاريع">Projects</span></h3>
+                        <p class="i18n" data-en="Built more than 3 projects" data-ar="نفّذت أكتر من 3 مشاريع">Built more than 3 projects</p>
+                    </div>
+                </div>
+            </div>
+            <img src="images/img.jpg" alt="Seif Mohamed Elneary">
+        </div>
+    </section>
+    <section class="skills-section" id="skills">
+        <p class="i18n" data-en="SKILLS" data-ar="المهارات">SKILLS</p>
+        <h1 class="i18n" data-en="Tools I Work With" data-ar="الأدوات اللي بشتغل بيها">Tools I Work With</h1>
+        <hr>
+        <div class="skills-grid" data-reveal="zoom">
+            <div class="skill-item" style="--percent:90%">
+                <div class="skill-head">
+                    <i class="fa-brands fa-html5 skill-icon"></i>
+                    <span class="skill-name">HTML5</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+            </div>
+            <div class="skill-item" style="--percent:85%">
+                <div class="skill-head">
+                    <i class="fa-brands fa-css3-alt skill-icon"></i>
+                    <span class="skill-name">CSS3</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+            </div>
+            <div class="skill-item" style="--percent:75%">
+                <div class="skill-head">
+                    <i class="fa-brands fa-js skill-icon"></i>
+                    <span class="skill-name">JavaScript</span>
+                    <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+            </div>
+            <div class="skill-item" style="--percent:80%">
+                <div class="skill-head">
+                    <i class="fa-brands fa-bootstrap skill-icon"></i>
+                    <span class="skill-name">Bootstrap</span>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+            </div>
+            <div class="skill-item" style="--percent:75%">
+                <div class="skill-head">
+                    <i class="fa-brands fa-git-alt skill-icon"></i>
+                    <span class="skill-name">Git &amp; GitHub</span>
+                    <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+            </div>
+            <div class="skill-item" style="--percent:85%">
+                <div class="skill-head">
+                    <i class="fa-solid fa-mobile-screen-button skill-icon"></i>
+                    <span class="skill-name i18n" data-en="Responsive Design" data-ar="التصميم المتجاوب">Responsive Design</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+            </div>
+        </div>
+    </section>
+    <section class="project" id="project">
+        <p class="i18n" data-en="PROJECTS" data-ar="المشاريع">PROJECTS</p>
+        <h1 class="i18n" data-en="Featured Work" data-ar="أبرز الأعمال">Featured Work</h1>
+        <hr>
+        <div class="info-pro">
+            <p class="i18n" data-en="A showcase of my recent projects demonstrating expertise in frontend" data-ar="عرض لأحدث مشاريعي اللي بتوضح خبرتي في تطوير الفرونت إند">A showcase of my recent projects demonstrating expertise in frontend </p>
+            <p class="i18n" data-en="development, responsive design, and clean UI implementation." data-ar="والتصميم المتجاوب وتنفيذ واجهات نظيفة.">development, responsive design, and clean UI implementation.</p>
+        </div>
+        <div class="projects-container" data-reveal="right">
+
+            <div class="project-card">
+                <img src="images/Cleveroad.jpg" alt="Cafe Landing Page">
+                <h3 class="i18n" data-en="Cafe Landing Page" data-ar="صفحة كافيه">Cafe Landing Page</h3>
+                <p class="i18n" data-en="A modern and responsive cafe website showcasing the menu, cafe information, and location with a clean and attractive user interface." data-ar="موقع كافيه عصري ومتجاوب بيعرض المنيو ومعلومات الكافيه والموقع بواجهة نظيفة وجذابة.">A modern and responsive cafe website showcasing the menu, cafe information, and location with a clean and attractive user interface.</p>
+                <div class="skills">
+                    <a href="#">HTML</a>
+                    <a href="#">CSS</a>
+                    <a href="#">JavaScript</a>
+                </div>
+                <div class="btns">
+                    <a href="https://github.com/seif-elneary/coffee-shop" class="btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://coffee-shop-nine-pi.vercel.app/" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> <span class="i18n" data-en="Live Demo" data-ar="معاينة حية">Live Demo</span></a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="images/Screenshot 2026-08-07 170957.png" alt="Vacation Inn – Hotel Booking Website">
+                <h3 class="i18n" data-en="Vacation Inn – Hotel Booking Website" data-ar="فاكيشن إن – موقع حجز فندق">Vacation Inn – Hotel Booking Website</h3>
+                <p class="i18n" data-en="A modern and fully responsive hotel website designed with a luxury interface, featuring dark mode, language switching, and interactive sections." data-ar="موقع فندقي عصري ومتجاوب بالكامل بواجهة فاخرة، فيه دارك مود وتبديل لغة وأقسام تفاعلية.">A modern and fully responsive hotel website designed with a luxury interface, featuring dark mode, language switching, and interactive sections.</p>
+                <div class="skills">
+                    <a href="#">HTML</a>
+                    <a href="#">CSS</a>
+                    <a href="#">JavaScript</a>
+                </div>
+                <div class="btns">
+                    <a href="https://github.com/seif-elneary/vacation-inn-hotel" class="btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://vacation-inn-hotel.vercel.app/" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> <span class="i18n" data-en="Live Demo" data-ar="معاينة حية">Live Demo</span></a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="images/Weather Forecast Dashboard.jpg" alt="Personal Portfolio Website">
+                <h3 class="i18n" data-en="Personal Portfolio Website" data-ar="موقع بورتفوليو شخصي">Personal Portfolio Website</h3>
+                <p class="i18n" data-en="A personal developer portfolio showcasing my skills, projects, and experience with a modern and responsive design." data-ar="بورتفوليو شخصي بيعرض مهاراتي ومشاريعي وخبرتي بتصميم عصري ومتجاوب.">A personal developer portfolio showcasing my skills, projects, and experience with a modern and responsive design.</p>
+                <div class="skills">
+                    <a href="#">HTML</a>
+                    <a href="#">CSS</a>
+                    <a href="#">JavaScript</a>
+                </div>
+                <div class="btns">
+                    <a href="https://github.com/seif-elneary/personal-portfolio-Seif" class="btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://personal-portfolio-seif.vercel.app/" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> <span class="i18n" data-en="Live Demo" data-ar="معاينة حية">Live Demo</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="services" id="services">
+        <p class="i18n" data-en="SERVICES" data-ar="الخدمات">SERVICES</p>
+        <h1 class="i18n" data-en="Our Features & Services" data-ar="مميزاتي وخدماتي">Our Features & Services</h1>
+        <hr>
+        <div class="services-container" data-reveal="fade">
+
+            <div class="service-card">
+                <img src="images/web.svg" alt="Web Development">
+                <h3 class="i18n" data-en="Web Development" data-ar="تطوير الويب">Web Development</h3>
+                <p class="i18n" data-en="Building modern and responsive websites using HTML, CSS, and JavaScript." data-ar="بناء مواقع عصرية ومتجاوبة باستخدام HTML وCSS وJavaScript.">Building modern and responsive websites using HTML, CSS, and JavaScript.</p>
+            </div>
+
+            <div class="service-card">
+                <img src="images/app.svg" alt="Frontend Development">
+                <h3 class="i18n" data-en="Frontend Development" data-ar="تطوير الفرونت إند">Frontend Development</h3>
+                <p class="i18n" data-en="Creating clean and interactive frontend interfaces with a focus on usability and performance." data-ar="بناء واجهات فرونت إند نظيفة وتفاعلية مع التركيز على سهولة الاستخدام والأداء.">Creating clean and interactive frontend interfaces with a focus on usability and performance.</p>
+            </div>
+
+            <div class="service-card">
+                <img src="images/dm.svg" alt="Responsive Web Design">
+                <h3 class="i18n" data-en="Responsive Web Design" data-ar="تصميم متجاوب">Responsive Web Design</h3>
+                <p class="i18n" data-en="Designing websites that work smoothly across desktop, tablet, and mobile devices." data-ar="تصميم مواقع تشتغل بسلاسة على الديسكتوب والتابلت والموبايل.">Designing websites that work smoothly across desktop, tablet, and mobile devices.</p>
+            </div>
+
+            <div class="service-card">
+                <img src="images/seo.svg" alt="UI Implementation">
+                <h3 class="i18n" data-en="UI Implementation" data-ar="تنفيذ الواجهات">UI Implementation</h3>
+                <p class="i18n" data-en="Turning designs and ideas into functional, responsive web interfaces." data-ar="تحويل التصاميم والأفكار لواجهات ويب شغالة ومتجاوبة.">Turning designs and ideas into functional, responsive web interfaces.</p>
+            </div>
+
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <p class="i18n" data-en="CONTACT" data-ar="تواصل">CONTACT</p>
+        <h1 class="i18n" data-en="Get in Touch with Us" data-ar="تواصل معايا">Get in Touch with Us</h1>
+        <div class="contact-content" data-reveal="up">
+            <div class="contact-info slide-in-left">
+                <p class="i18n" data-en="I'm always open to discuss exciting projects and new opportunities. Let's collaborate!" data-ar="دايمًا متاح لمناقشة مشاريع جديدة وفرص شغل. يلا نتعاون!">I'm always open to discuss exciting projects and new opportunities. Let's collaborate!</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>elnearyseif273@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+20 101 208 7282</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span class="i18n" data-en="Kafr El Sheikh, Egypt" data-ar="كفر الشيخ، مصر">Kafr El Sheikh, Egypt</span>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/seif-elneary" class="social-link" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/eng-seif-mohamed-elneary-b58317408/" class="social-link" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="https://wa.me/201012087282" class="social-link" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form slide-in-right">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required name="user_name" class="i18n-ph" data-en="Your Name" data-ar="اسمك">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required name="user_email" class="i18n-ph" data-en="Your Email" data-ar="بريدك الإلكتروني">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required class="i18n-ph" data-en="Your Message" data-ar="رسالتك"></textarea>
+                    </div>
+                    <button type="submit" class="btn-send i18n" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <h2 class="footer-logo">S.M</h2>
+            <ul class="footer-links">
+                <li><a href="#home"><span class="i18n" data-en="Home" data-ar="الرئيسية">Home</span></a></li>
+                <li><a href="#about"><span class="i18n" data-en="About" data-ar="نبذة عني">About</span></a></li>
+                <li><a href="#project"><span class="i18n" data-en="Projects" data-ar="المشاريع">Projects</span></a></li>
+                <li><a href="#services"><span class="i18n" data-en="Services" data-ar="الخدمات">Services</span></a></li>
+                <li><a href="#contact"><span class="i18n" data-en="Contact" data-ar="تواصل">Contact</span></a></li>
+            </ul>
+            <div class="footer-social">
+                <a href="https://github.com/seif-elneary" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/eng-seif-mohamed-elneary-b58317408/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://wa.me/201012087282" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <p class="footer-copy"><span class="i18n" data-en="© 2025 Seif Mohamed Elneary. All Rights Reserved." data-ar="© 2025 سيف محمد النيري. جميع الحقوق محفوظة.">© 2025 Seif Mohamed Elneary. All Rights Reserved.</span></p>
+        </div>
+    </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
