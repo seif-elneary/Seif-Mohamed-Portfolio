@@ -54,19 +54,6 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 revealElements.forEach(el => revealObserver.observe(el));
 
-/* ---- animated skill progress bars ---- */
-const skillItems = document.querySelectorAll('.skill-item');
-const skillObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry, i) => {
-    if (entry.isIntersecting) {
-      setTimeout(() => entry.target.classList.add('in-view'), i * 120);
-      skillObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.3 });
-
-skillItems.forEach(item => skillObserver.observe(item));
-
 const backToTop = document.createElement('div');
 backToTop.innerHTML = '<i class="fa-solid fa-chevron-up"></i>';
 backToTop.id = "back-to-top";
@@ -97,7 +84,7 @@ backToTop.addEventListener('mouseover', () => backToTop.style.transform = 'scale
 backToTop.addEventListener('mouseout', () => backToTop.style.transform = 'scale(1)');
 
 const cards = document.querySelectorAll('.project-card, .c1, .service-card');
-cards.forEach(card => {
+if (window.matchMedia('(hover: hover)').matches) cards.forEach(card => {
   card.addEventListener('mouseenter', () => card.style.transform = 'translateY(-8px) scale(1.05)');
   card.addEventListener('mouseleave', () => card.style.transform = 'translateY(0) scale(1)');
 });
@@ -154,6 +141,15 @@ document.addEventListener("DOMContentLoaded", () => {
   const mainPage = document.getElementById("main-page");
   const loadingScreen = document.getElementById("loading-screen");
 
+  // intro plays once per visit
+  let seen = false;
+  try { seen = sessionStorage.getItem('intro') === '1'; sessionStorage.setItem('intro', '1'); } catch (e) {}
+  if (seen) {
+    loadingScreen.style.display = 'none';
+    mainPage.classList.add('visible');
+    return;
+  }
+
   function showElement(element, delay=0){
     setTimeout(() => {
       element.classList.remove("hidden");
@@ -162,17 +158,17 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   showElement(loadingText, 0);          
-  showElement(mainIcon, 800);         
+  showElement(mainIcon, 250);         
   subIcons.forEach((icon, idx) => {
-    showElement(icon, 1600 + idx*400);  
+    showElement(icon, 500 + idx*150);  
   });
-  showElement(designerText, 2800);    
+  showElement(designerText, 950);    
 
   setTimeout(() => {
     loadingScreen.style.opacity = '0';
     setTimeout(() => loadingScreen.style.display='none', 500);
     mainPage.classList.add("visible");
-  }, 4000);
+  }, 2000);
 });
 
 /* ==========================================================================
@@ -286,24 +282,52 @@ document.addEventListener("DOMContentLoaded", () => {
 })();
 
 /* ==========================================================================
-   Mobile Menu
+   Scroll progress bar
    ========================================================================== */
 (function () {
-  const btn = document.getElementById('menu-toggle');
-  const menu = document.getElementById('main-menu');
-
-  function setMenu(open) {
-    menu.classList.toggle('open', open);
-    btn.setAttribute('aria-expanded', open);
-    btn.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  const bar = document.getElementById('scroll-progress');
+  function update() {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = `scaleX(${max > 0 ? Math.min(window.scrollY / max, 1) : 0})`;
   }
-
-  btn.addEventListener('click', e => {
-    e.stopPropagation();
-    setMenu(!menu.classList.contains('open'));
-  });
-  menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('click', e => {
-    if (!e.target.closest('.div-list')) setMenu(false);
-  });
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
 })();
+
+/* ==========================================================================
+   Swipe dots (phones)
+   ========================================================================== */
+document.querySelectorAll('.projects-container, .services-container').forEach(slider => {
+  const slides = [...slider.children];
+  const dots = document.createElement('div');
+  dots.className = 'slider-dots';
+  slides.forEach((slide, i) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.setAttribute('aria-label', `${i + 1} / ${slides.length}`);
+    if (i === 0) dot.classList.add('on');
+    dot.addEventListener('click', () => slide.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }));
+    dots.appendChild(dot);
+  });
+  slider.after(dots);
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const index = slides.indexOf(entry.target);
+      [...dots.children].forEach((dot, i) => dot.classList.toggle('on', i === index));
+    });
+  }, { root: slider, threshold: 0.7 });
+  slides.forEach(slide => observer.observe(slide));
+});
+
+/* ==========================================================================
+   Contact form -> WhatsApp
+   ========================================================================== */
+document.getElementById('contact-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const data = new FormData(e.target);
+  const labels = currentLang === 'ar' ? ['الاسم', 'الإيميل'] : ['Name', 'Email'];
+  const text = `${labels[0]}: ${data.get('user_name')}\n${labels[1]}: ${data.get('user_email')}\n\n${data.get('message')}`;
+  window.open('https://wa.me/201012087282?text=' + encodeURIComponent(text), '_blank');
+});

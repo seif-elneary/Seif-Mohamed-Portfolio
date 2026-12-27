@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seif Mohamed Elneary</title>
-    <link rel="stylesheet" href="stayle.css?v=4">
+    <link rel="stylesheet" href="stayle.css?v=5">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:wght@300..800&family=Playfair+Display:wght@400..900&family=Unbounded:wght@200..900&family=JetBrains+Mono:wght@400..800&family=Cairo:wght@300..900&family=Tajawal:wght@300..900&display=swap" rel="stylesheet">
@@ -44,12 +44,11 @@
         </button>
     </div>
 
+    <div id="scroll-progress"></div>
+
     <div id="main-page">
     <header class="header-list">
         <div class="div-list ">
-            <button id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-menu">
-                <i class="fa-solid fa-bars"></i>
-            </button>
             <ul class="ul-list" id="main-menu">
                 <li class="active">
                     <i class="fa-regular fa-house"></i>
@@ -88,16 +87,16 @@
                 <h1 class="i18n" data-en="Hi, I'm Seif Mohamed Elneary" data-ar="أهلاً، أنا سيف محمد النعيري">Hi, I'm Seif Mohamed Elneary</h1>
                 <h3></h3>
                 <div class="info-p">
-                    <p class="i18n" data-en="I'm a junior frontend developer passionate about building clean," data-ar="مطور فرونت إند مبتدئ شغوف ببناء واجهات نظيفة،">I'm a junior frontend developer passionate about building clean, </p>
+                    <p class="i18n" data-en="I'm a frontend developer passionate about building clean," data-ar="مطور فرونت إند شغوف ببناء واجهات نظيفة،">I'm a frontend developer passionate about building clean, </p>
                     <p class="i18n" data-en="responsive, and user-friendly web experiences. I work mainly with" data-ar="متجاوبة وسهلة الاستخدام. بشتغل بشكل أساسي بـ">responsive, and user-friendly web experiences. I work mainly with </p>
-                    <p class="i18n" data-en="HTML, CSS, JavaScript, Bootstrap, and Git/GitHub" data-ar="HTML وCSS وJavaScript وBootstrap وGit/GitHub">HTML, CSS, JavaScript, Bootstrap, and Git/GitHub</p>
+                    <p class="i18n" data-en="HTML, CSS, JavaScript, React.js, and Tailwind CSS" data-ar="HTML وCSS وJavaScript وReact.js وTailwind CSS">HTML, CSS, JavaScript, React.js, and Tailwind CSS</p>
                 </div>
                 <div class="info-p2">
                     <p><i class="fa-solid fa-location-dot"></i> <span class="i18n" data-en="Based in Kafr El Sheikh, Egypt" data-ar="مقيم في كفر الشيخ، مصر">Based in Kafr El Sheikh, Egypt</span></p>
                     <p><i class="fa-solid fa-briefcase"></i> <span class="i18n" data-en="Available Now" data-ar="متاح الآن">Available Now</span></p>
                 </div>
                 <div class="btnn">
-                    <button class="btn-home1"><i class="fa-solid fa-arrow-right"></i> <span class="i18n" data-en="Hire Me" data-ar="وظّفني">Hire Me</span></button>
+                    <a class="btn-home1" href="#contact"><i class="fa-solid fa-arrow-right"></i> <span class="i18n" data-en="Hire Me" data-ar="وظّفني">Hire Me</span></a>
                     <a class="btn-home2" href="assets/Seif_Mohamed_Elneary_CV.pdf" download="Seif_Mohamed_Elneary_CV.pdf"><i class="fa-solid fa-download"></i> <span class="i18n" data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span></a>
                 </div>
                 <div class="hhr">
@@ -136,8 +135,8 @@
                 <h2 class="i18n" data-en="What Drives Me" data-ar="اللي بيحمّسني">What Drives Me</h2>
                 <div class="card">
                     <div class="c1">
-                        <h3><i class="fa-solid fa-code"></i> <span class="i18n" data-en="Languoges" data-ar="اللغات">Languoges</span></h3>
-                        <p>HTML, CSS, JavaScript, Bootstrap, Git</p>
+                        <h3><i class="fa-solid fa-code"></i> <span class="i18n" data-en="Languages" data-ar="اللغات">Languages</span></h3>
+                        <p>HTML, CSS, JavaScript, React.js, Tailwind CSS</p>
                     </div>
                     <div class="c1">
                         <h3><i class="fa-solid fa-graduation-cap"></i> <span class="i18n" data-en="Education" data-ar="التعليم">Education</span></h3>
@@ -156,56 +155,40 @@
         <p class="i18n" data-en="SKILLS" data-ar="المهارات">SKILLS</p>
         <h1 class="i18n" data-en="Tools I Work With" data-ar="الأدوات اللي بشتغل بيها">Tools I Work With</h1>
         <hr>
-        <div class="skills-grid" data-reveal="zoom">
-            <div class="skill-item" style="--percent:90%">
-                <div class="skill-head">
-                    <i class="fa-brands fa-html5 skill-icon"></i>
-                    <span class="skill-name">HTML5</span>
-                    <span class="skill-percent">90%</span>
-                </div>
-                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
-            </div>
-            <div class="skill-item" style="--percent:85%">
-                <div class="skill-head">
-                    <i class="fa-brands fa-css3-alt skill-icon"></i>
-                    <span class="skill-name">CSS3</span>
-                    <span class="skill-percent">85%</span>
-                </div>
-                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
-            </div>
-            <div class="skill-item" style="--percent:75%">
-                <div class="skill-head">
-                    <i class="fa-brands fa-js skill-icon"></i>
-                    <span class="skill-name">JavaScript</span>
-                    <span class="skill-percent">75%</span>
-                </div>
-                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
-            </div>
-            <div class="skill-item" style="--percent:80%">
-                <div class="skill-head">
-                    <i class="fa-brands fa-bootstrap skill-icon"></i>
-                    <span class="skill-name">Bootstrap</span>
-                    <span class="skill-percent">80%</span>
-                </div>
-                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
-            </div>
-            <div class="skill-item" style="--percent:75%">
-                <div class="skill-head">
-                    <i class="fa-brands fa-git-alt skill-icon"></i>
-                    <span class="skill-name">Git &amp; GitHub</span>
-                    <span class="skill-percent">75%</span>
-                </div>
-                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
-            </div>
-            <div class="skill-item" style="--percent:85%">
-                <div class="skill-head">
-                    <i class="fa-solid fa-mobile-screen-button skill-icon"></i>
-                    <span class="skill-name i18n" data-en="Responsive Design" data-ar="التصميم المتجاوب">Responsive Design</span>
-                    <span class="skill-percent">85%</span>
-                </div>
-                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
-            </div>
-        </div>
+        <ul class="skills-grid" data-reveal="fade">
+            <li class="skill-tile" style="--c:#e34f26;--i:0">
+                <span class="skill-tile-icon"><i class="fa-brands fa-html5"></i></span>
+                <span class="skill-tile-name">HTML5</span>
+            </li>
+            <li class="skill-tile" style="--c:#1b73ba;--i:1">
+                <span class="skill-tile-icon"><i class="fa-brands fa-css3-alt"></i></span>
+                <span class="skill-tile-name">CSS3</span>
+            </li>
+            <li class="skill-tile" style="--c:#c79a00;--i:2">
+                <span class="skill-tile-icon"><i class="fa-brands fa-js"></i></span>
+                <span class="skill-tile-name">JavaScript (ES6+)</span>
+            </li>
+            <li class="skill-tile" style="--c:#0c9fc4;--i:3">
+                <span class="skill-tile-icon"><i class="fa-brands fa-react"></i></span>
+                <span class="skill-tile-name">React.js</span>
+            </li>
+            <li class="skill-tile" style="--c:#0ea5c6;--i:4">
+                <span class="skill-tile-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/></svg></span>
+                <span class="skill-tile-name">Tailwind CSS</span>
+            </li>
+            <li class="skill-tile" style="--c:#8b5cf6;--i:5">
+                <span class="skill-tile-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                <span class="skill-tile-name i18n" data-en="Responsive Design" data-ar="التصميم المتجاوب">Responsive Design</span>
+            </li>
+            <li class="skill-tile" style="--c:#f05032;--i:6">
+                <span class="skill-tile-icon"><i class="fa-brands fa-git-alt"></i></span>
+                <span class="skill-tile-name">Git &amp; GitHub</span>
+            </li>
+            <li class="skill-tile" style="--c:#12a070;--i:7">
+                <span class="skill-tile-icon"><i class="fa-solid fa-plug"></i></span>
+                <span class="skill-tile-name i18n" data-en="REST API Integration" data-ar="ربط الـ REST APIs">REST API Integration</span>
+            </li>
+        </ul>
     </section>
     <section class="project" id="project">
         <p class="i18n" data-en="PROJECTS" data-ar="المشاريع">PROJECTS</p>
@@ -341,7 +324,7 @@
                     <div class="form-group">
                         <textarea name="message" placeholder="Your Message" rows="5" required class="i18n-ph" data-en="Your Message" data-ar="رسالتك"></textarea>
                     </div>
-                    <button type="submit" class="btn-send i18n" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</button>
+                    <button type="submit" class="btn-send i18n" data-en="Send via WhatsApp" data-ar="إرسال على واتساب">Send via WhatsApp</button>
                 </form>
             </div>
         </div>
@@ -366,7 +349,7 @@
     </footer>
     </div>
 
-    <script src="main.js?v=3"></script>
+    <script src="main.js?v=4"></script>
 </body>
 
 </html>

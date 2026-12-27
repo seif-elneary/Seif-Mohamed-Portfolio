@@ -971,77 +971,6 @@ html[lang="ar"] .btnn, html[lang="ar"] .info-p2, html[lang="ar"] .btns, html[lan
 
 .skills-section hr{ width: 10%; }
 
-.skills-grid{
-  padding-top: 40px;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 28px;
-  max-width: 1000px;
-  width: 100%;
-  margin: auto;
-}
-
-.skill-item{
-  background: var(--card-bg);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 18px 22px;
-  box-shadow: 0 5px 15px var(--card-shadow);
-  transition: transform 0.3s ease, border-color 0.3s ease;
-}
-
-.skill-item:hover{
-  transform: translateY(-5px);
-  border-color: var(--accent);
-}
-
-.skill-head{
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-
-.skill-icon{
-  font-size: 20px;
-  color: var(--accent);
-  width: 24px;
-  text-align: center;
-}
-
-.skill-name{
-  font-family: 'JetBrains Mono', monospace;
-  font-weight: 600;
-  color: var(--text);
-  flex: 1;
-}
-
-.skill-percent{
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 13px;
-  color: var(--text-muted);
-}
-
-.skill-bar-track{
-  width: 100%;
-  height: 8px;
-  border-radius: 6px;
-  background: var(--code-line);
-  overflow: hidden;
-}
-
-.skill-bar-fill{
-  height: 100%;
-  width: 0%;
-  border-radius: 6px;
-  background: linear-gradient(90deg, var(--accent), #8b8fff);
-  transition: width 1.4s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.skill-item.in-view .skill-bar-fill{
-  width: var(--percent);
-}
-
 /* ==========================================================================
    Responsive (all devices)
    ========================================================================== */
@@ -1050,7 +979,7 @@ html, body{ overflow-x: clip; }
 img{ max-width: 100%; }
 
 .header-list{ margin: 15px 0; background-color: transparent; pointer-events: none; }
-.ul-list, #menu-toggle{ pointer-events: auto; }
+.ul-list{ pointer-events: auto; }
 .ul-list{ gap: clamp(0.9rem, 2.6vw, 3rem); }
 html[lang="ar"] .ul-list{ gap: clamp(0.9rem, 2.4vw, 2.2rem); }
 
@@ -1092,51 +1021,15 @@ html[lang="ar"] .ul-list{ gap: clamp(0.9rem, 2.4vw, 2.2rem); }
 .projects-container, .services-container{ width: 100%; }
 .projects-container{ grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
 .services-container{ grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
-.skills-grid{ grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
 .project-card img{ aspect-ratio: 2 / 1; object-fit: cover; object-position: top; }
 .contact-content{ width: 100%; }
 .contact-info, .contact-form{ min-width: 0; }
 .contact-item span{ overflow-wrap: anywhere; }
 
-#menu-toggle{
-  display: none;
-  width: 46px;
-  height: 46px;
-  border: none;
-  border-radius: 50%;
-  background: var(--accent);
-  color: #fff;
-  font-size: 18px;
-  cursor: pointer;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 4px 12px var(--card-shadow);
-}
-
 #loading-screen{ padding: 0 20px; }
 
 /* tablets + phones */
 @media (max-width: 900px){
-  .header-list{ margin: 0; }
-  .div-list{ justify-content: flex-end; padding: 14px 16px; position: relative; }
-  #menu-toggle{ display: flex; }
-  .ul-list, html[lang="ar"] .ul-list{
-    display: none;
-    position: absolute;
-    top: 70px;
-    inset-inline-end: 16px;
-    width: min(260px, calc(100vw - 32px));
-    max-height: calc(100vh - 90px);
-    overflow-y: auto;
-    flex-direction: column;
-    gap: 4px;
-    padding: 12px;
-    border-radius: 18px;
-  }
-  .ul-list.open, html[lang="ar"] .ul-list.open{ display: flex; }
-  .ul-list li, .ul-list li.active{ padding: 0 14px; gap: 10px; }
-  .ul-list li a{ flex: 1; padding: 12px 0; }
-
   .home, .about, .skills-section, .project, .services, .contact{
     margin: 70px auto;
     padding: 0 20px;
@@ -1173,7 +1066,6 @@ html[lang="ar"] .ul-list{ gap: clamp(0.9rem, 2.4vw, 2.2rem); }
   #back-to-top{ right: 16px !important; bottom: 16px !important; width: 42px !important; height: 42px !important; }
 }
 
-.skill-name{ text-align: start; }
 .info-pro{ text-align: center; }
 
 /* keep card rows balanced on tablets */
@@ -1201,4 +1093,139 @@ html[lang="ar"] .ul-list{ gap: clamp(0.9rem, 2.4vw, 2.2rem); }
   padding: 5px 10px;
   border-radius: 6px;
   margin: 3px;
+}
+
+/* ==========================================================================
+   Skills tiles
+   ========================================================================== */
+.skills-grid{
+  list-style: none;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.skill-tile{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 26px 12px;
+  border-radius: 18px;
+  background: var(--card-bg);
+  box-shadow: 0 4px 14px var(--card-shadow);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.skill-tile-icon{
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 14%, transparent);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+.skill-tile-icon svg{ width: 32px; height: 32px; }
+.skill-tile-name{ font-weight: 600; font-size: 15px; color: var(--text); }
+@media (hover: hover){
+  .skill-tile:hover{ transform: translateY(-5px); }
+  .skill-tile:hover .skill-tile-icon{ background: var(--c); color: #fff; }
+}
+.skill-tile:active{ transform: scale(0.95); }
+.skill-tile:active .skill-tile-icon{ background: var(--c); color: #fff; }
+
+/* tiles pop in one after the other */
+@media (prefers-reduced-motion: no-preference){
+  .skills-grid.reveal .skill-tile{ opacity: 0; }
+  .skills-grid.active-reveal .skill-tile{ animation: tile-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) backwards; animation-delay: calc(var(--i) * 70ms); opacity: 1; }
+}
+@keyframes tile-in{ from{ opacity: 0; transform: translateY(24px) scale(0.9); } }
+
+/* ==========================================================================
+   Phone / tablet experience
+   ========================================================================== */
+a.btn-home1{ display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+#contact{ scroll-margin-top: 80px; }
+
+#scroll-progress{
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  z-index: 1002;
+}
+html[dir="rtl"] #scroll-progress{ transform-origin: right; }
+
+.slider-dots{ display: none; }
+
+@media (max-width: 900px){
+  /* app-style bottom bar */
+  header{ top: auto; bottom: 0; padding-bottom: env(safe-area-inset-bottom); }
+  .header-list{ margin: 0; }
+  .div-list{ padding: 0 10px 12px; }
+  .ul-list, html[lang="ar"] .ul-list{
+    gap: 2px;
+    padding: 6px;
+    width: 100%;
+    max-width: 440px;
+    justify-content: space-between;
+    border-radius: 28px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.22);
+  }
+  .ul-list li, .ul-list li.active{ position: relative; height: 44px; min-width: 42px; padding: 0 10px; justify-content: center; gap: 0; }
+  .ul-list li i{ font-size: 18px; color: var(--text-muted); }
+  .ul-list li a{ font-size: 13px; white-space: nowrap; max-width: 0; overflow: hidden; opacity: 0; transition: max-width 0.35s ease, opacity 0.25s ease; }
+  .ul-list li a::after{ content: ""; position: absolute; inset: 0; border-radius: 25px; }
+  .ul-list li.active{ padding: 0 14px; gap: 7px; }
+  .ul-list li.active a{ max-width: 90px; opacity: 1; }
+  .footer{ padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+
+  #ui-controls{ position: absolute; top: 14px; bottom: auto; left: auto; inset-inline-end: 16px; flex-direction: row; }
+  #back-to-top{ display: none !important; }
+
+  .home{ margin-top: 76px; }
+  .home-container{ gap: 1.4rem; }
+  .home-container > img{
+    order: -1;
+    width: 190px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-position: center 12%;
+    border: 4px solid var(--card-bg);
+    box-shadow: 0 0 0 3px var(--accent), 0 12px 30px var(--card-shadow);
+  }
+}
+
+@media (max-width: 640px){
+  .skills-grid{ grid-template-columns: repeat(2, 1fr); gap: 12px; padding-top: 26px; }
+  .skill-tile{ padding: 18px 8px; gap: 10px; }
+  .skill-tile-icon{ width: 52px; height: 52px; font-size: 26px; }
+  .skill-tile-name{ font-size: 14px; }
+
+  /* swipeable cards */
+  .projects-container, .services-container{
+    display: flex;
+    gap: 14px;
+    width: 100vw;
+    max-width: none;
+    margin: 0 -20px;
+    padding: 20px 9vw 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .projects-container::-webkit-scrollbar, .services-container::-webkit-scrollbar{ display: none; }
+  .project-card, .service-card{ flex: 0 0 82vw; scroll-snap-align: center; }
+  .slider-dots{ display: flex; justify-content: center; gap: 8px; }
+  .slider-dots button{ width: 9px; height: 9px; padding: 0; border: none; border-radius: 9px; background: var(--text-muted); opacity: 0.4; transition: width 0.3s ease, opacity 0.3s ease; position: relative; }
+  .slider-dots button::after{ content: ""; position: absolute; inset: -14px -4px; }
+  .slider-dots button.on{ width: 26px; background: var(--accent); opacity: 1; }
 }
