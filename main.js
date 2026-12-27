@@ -284,3 +284,23 @@ document.addEventListener("DOMContentLoaded", () => {
   resize();
   setInterval(draw, 55);
 })();
+
+/* ==========================================================================
+   Mobile Menu
+   ========================================================================== */
+(function () {
+  const btn = document.getElementById('menu-toggle');
+  const menu = document.getElementById('main-menu');
+
+  function setMenu(open) {
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+    btn.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  }
+
+  btn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.div-list')) setMenu(false);
+  });
+})();

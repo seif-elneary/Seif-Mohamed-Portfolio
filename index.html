@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seif Mohamed Elneary</title>
-    <link rel="stylesheet" href="stayle.css">
+    <link rel="stylesheet" href="stayle.css?v=2">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:wght@300..800&family=Playfair+Display:wght@400..900&family=Unbounded:wght@200..900&family=JetBrains+Mono:wght@400..800&family=Cairo:wght@300..900&family=Tajawal:wght@300..900&display=swap" rel="stylesheet">
@@ -47,7 +47,10 @@
     <div id="main-page">
     <header class="header-list">
         <div class="div-list ">
-            <ul class="ul-list">
+            <button id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="ul-list" id="main-menu">
                 <li class="active">
                     <i class="fa-regular fa-house"></i>
                     <a href="#home"><span class="i18n" data-en="Home" data-ar="الرئيسية">Home</span></a>
@@ -110,7 +113,7 @@
                     </ul>
                 </div>
             </div>
-            <img src="images/img2.jpg" alt="Seif Mohamed Elneary">
+            <img src="images/seif.jpg" alt="Seif Mohamed Elneary">
         </div>
     </section>
     <!-- fine home  -->
@@ -139,7 +142,7 @@
                 <div class="card">
                     <div class="c1">
                         <h3><i class="fa-solid fa-code"></i> <span class="i18n" data-en="Languoges" data-ar="اللغات">Languoges</span></h3>
-                        <p>HTML,CSS,JavaScript,Bootstrap,Git</p>
+                        <p>HTML, CSS, JavaScript, Bootstrap, Git</p>
                     </div>
                     <div class="c1">
                         <h3><i class="fa-solid fa-graduation-cap"></i> <span class="i18n" data-en="Education" data-ar="التعليم">Education</span></h3>
@@ -151,7 +154,7 @@
                     </div>
                 </div>
             </div>
-            <img src="images/img.jpg" alt="Seif Mohamed Elneary">
+            <img src="images/seif.jpg" alt="Seif Mohamed Elneary">
         </div>
     </section>
     <section class="skills-section" id="skills">
@@ -367,7 +370,7 @@
     </footer>
     </div>
 
-    <script src="main.js"></script>
+    <script src="main.js?v=2"></script>
 </body>
 
 </html>
