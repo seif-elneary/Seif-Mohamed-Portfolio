@@ -41,7 +41,8 @@ function applyLang(lang) {
   placeSlides();
   requestAnimationFrame(moveMark);
 }
-$('#lang-toggle').addEventListener('click', () => {
+$('#lang-toggle').addEventListener('click', e => {
+  e.preventDefault();
   const next = root.lang === 'ar' ? 'en' : 'ar';
   save('lang', next);
   if (document.startViewTransition && !calm) document.startViewTransition(() => applyLang(next));

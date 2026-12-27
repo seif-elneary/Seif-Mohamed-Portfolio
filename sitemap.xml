@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://seif-elneary.github.io/Seif-Mohamed-Portfolio/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seif-elneary.github.io/Seif-Mohamed-Portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seif-elneary.github.io/Seif-Mohamed-Portfolio/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seif-elneary.github.io/Seif-Mohamed-Portfolio/"/>
+    <image:image><image:loc>https://seif-elneary.github.io/Seif-Mohamed-Portfolio/images/seif-elneary.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://seif-elneary.github.io/Seif-Mohamed-Portfolio/ar/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seif-elneary.github.io/Seif-Mohamed-Portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://seif-elneary.github.io/Seif-Mohamed-Portfolio/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seif-elneary.github.io/Seif-Mohamed-Portfolio/"/>
+    <image:image><image:loc>https://seif-elneary.github.io/Seif-Mohamed-Portfolio/images/seif-elneary.jpg</image:loc></image:image>
+  </url>
+</urlset>
