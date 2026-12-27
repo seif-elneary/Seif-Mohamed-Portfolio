@@ -17,7 +17,7 @@
         (function (d) {
             d.classList.add('js');
             try {
-                d.dataset.theme = localStorage.getItem('theme') || 'dark';
+                localStorage.removeItem('theme');
                 if (localStorage.getItem('lang') === 'ar') { d.lang = 'ar'; d.dir = 'rtl'; }
             } catch (e) {}
         })(document.documentElement);
@@ -27,7 +27,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"
     />
-    <link rel="stylesheet" href="stayle.css?v=7">
+    <link rel="stylesheet" href="stayle.css?v=8">
 </head>
 
 <body>
@@ -237,10 +237,25 @@
         </section>
     </main>
 
-    <footer class="footer"><p class="i18n" data-en="© 2026 Seif Mohamed Elneary. All rights reserved." data-ar="© 2026 سيف محمد النعيري. جميع الحقوق محفوظة.">© 2026 Seif Mohamed Elneary. All rights reserved.</p></footer>
+    <footer class="footer">
+        <div class="footer-in">
+            <div class="footer-top">
+                <div>
+                    <a class="brand" href="#home" dir="ltr">S.M</a>
+                    <p class="i18n" data-en="Not just code. I turn ideas into digital experiences." data-ar="مش مجرد كود... أنا بحوّل الأفكار لتجارب رقمية.">Not just code. I turn ideas into digital experiences.</p>
+                </div>
+                <a class="btn primary" href="#contact"><span class="i18n" data-en="Start your project" data-ar="ابدأ مشروعك">Start your project</span></a>
+            </div>
+            <ul class="footer-links"><li><a href="#home"><span class="i18n" data-en="Home" data-ar="الرئيسية">Home</span></a></li><li><a href="#about"><span class="i18n" data-en="About" data-ar="نبذة عني">About</span></a></li><li><a href="#skills"><span class="i18n" data-en="Skills" data-ar="المهارات">Skills</span></a></li><li><a href="#project"><span class="i18n" data-en="Projects" data-ar="المشاريع">Projects</span></a></li><li><a href="#services"><span class="i18n" data-en="Services" data-ar="الخدمات">Services</span></a></li><li><a href="#contact"><span class="i18n" data-en="Contact" data-ar="تواصل">Contact</span></a></li></ul>
+            <div class="footer-end">
+                <p class="i18n" data-en="© 2026 Seif Mohamed Elneary. All rights reserved." data-ar="© 2026 سيف محمد النعيري. جميع الحقوق محفوظة.">© 2026 Seif Mohamed Elneary. All rights reserved.</p>
+                <div class="social"><a href="https://github.com/seif-elneary" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/eng-seif-mohamed-elneary-b58317408/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a><a href="https://wa.me/201012087282" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a href="https://x.com/SeifElnearl22" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a href="https://www.instagram.com/seif_elneary224/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></div>
+            </div>
+        </div>
+    </footer>
 
-    <script src="main.js?v=6"></script>
-    <script src="scene.js?v=1" defer></script>
+    <script src="main.js?v=7"></script>
+    <script src="scene.js?v=2" defer></script>
 </body>
 
 </html>

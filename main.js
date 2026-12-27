@@ -57,7 +57,6 @@ function applyTheme(theme) {
 // the new theme spreads out from the button
 themeButton.addEventListener('click', () => {
   const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  save('theme', next);
   if (!document.startViewTransition || calm) return applyTheme(next);
   const box = themeButton.getBoundingClientRect();
   const x = box.left + box.width / 2, y = box.top + box.height / 2;
