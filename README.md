@@ -2,8 +2,8 @@
 
 Portfolio of **Seif Mohamed Elneary**, Front-End Developer from Kafr El Sheikh, Egypt.
 
-- English: https://seif-elneary.github.io/Seif-Mohamed-Portfolio/
-- بالعربي: https://seif-elneary.github.io/Seif-Mohamed-Portfolio/ar/
+- English: https://seif-mohamed-elnearyportfolio.vercel.app/
+- بالعربي: https://seif-mohamed-elnearyportfolio.vercel.app/ar/
 
 <img src="images/seif-elneary.jpg" width="240" alt="Seif Elneary (سيف النعيري), Front-End Developer">
 
