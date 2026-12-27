@@ -207,9 +207,8 @@ html[dir="rtl"] .deck-nav > button i { transform: scaleX(-1); }
   .cube { animation: spin 14s linear infinite; animation-delay: calc(var(--i) * -1.7s); }
   @keyframes spin { from { transform: rotateX(-22deg) rotateY(0deg); } to { transform: rotateX(-22deg) rotateY(360deg); } }
 
-  .slide.on.play .screen img { animation: tour 15s ease-in-out 1.2s infinite alternate both; }
-  .slide.on.play .phone .screen img { animation-duration: 12s; }
-  @keyframes tour { 0%, 6% { transform: none; } 94%, 100% { transform: translateY(calc(-100% + 100cqh)); } }
+  .slide.on.play .screen img { animation: tour 3s ease-in-out 0.7s infinite alternate both; }
+  @keyframes tour { from { transform: none; } to { transform: translateY(max(calc(-100% + 100cqh), -95cqh)); } }
 
   /* cards swing up into place */
   .js .rise { opacity: 0; transform: perspective(900px) translateY(70px) rotateX(-50deg) scale(0.92); transform-origin: 50% 100%; }
@@ -277,6 +276,10 @@ html[dir="rtl"] .deck-nav > button i { transform: scaleX(-1); }
 @media (max-width: 370px) {
   .tabs { inset-inline: 6px; }
   .tabs a { min-width: 38px; padding: 0 9px; }
+}
+@media (max-width: 319px) {
+  .tabs a { min-width: 0; padding: 0 8px; }
+  .tabs a.on span { max-width: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

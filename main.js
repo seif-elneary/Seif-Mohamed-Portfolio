@@ -168,7 +168,22 @@ function placeSlides() {
     dots.children[i].classList.toggle('on', step === 0);
   });
 }
-function show(i) { front = (i + slides.length) % slides.length; pull = 0; placeSlides(); }
+function show(i) { front = (i + slides.length) % slides.length; pull = 0; placeSlides(); restart(); }
+
+// moves on by itself; any manual move starts the wait again
+const STAY = 3500;
+let timer;
+let inView = false;
+function restart() {
+  clearTimeout(timer);
+  if (calm || !inView || document.hidden) return;
+  timer = setTimeout(() => {
+    // hold while dragging, or while someone is about to open the project
+    if (from !== null || $('.slide-info .btn:hover, .deck a:focus-visible')) restart();
+    else show(front + 1);
+  }, STAY);
+}
+document.addEventListener('visibilitychange', restart);
 $('#next').addEventListener('click', () => show(front + 1));
 $('#prev').addEventListener('click', () => show(front - 1));
 
@@ -200,7 +215,9 @@ deck.addEventListener('click', e => {
   if (slide && !slide.classList.contains('on')) { e.preventDefault(); show(slides.indexOf(slide)); }
 });
 new IntersectionObserver(entries => entries.forEach(({ isIntersecting }) => {
+  inView = isIntersecting;
   slides.forEach(s => s.classList.toggle('play', isIntersecting));
+  restart();
 }), { threshold: 0.25 }).observe(deck);
 
 /* ==========================================================================
