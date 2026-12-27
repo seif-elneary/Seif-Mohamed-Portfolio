@@ -298,7 +298,10 @@ document.addEventListener("DOMContentLoaded", () => {
     btn.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
   }
 
-  btn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+  btn.addEventListener('click', e => {
+    e.stopPropagation();
+    setMenu(!menu.classList.contains('open'));
+  });
   menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('click', e => {
     if (!e.target.closest('.div-list')) setMenu(false);
