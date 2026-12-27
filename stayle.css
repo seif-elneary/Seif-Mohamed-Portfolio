@@ -1188,3 +1188,17 @@ html[lang="ar"] .ul-list{ gap: clamp(0.9rem, 2.4vw, 2.2rem); }
 /* about text */
 .about-info p{ font-size: 16px; line-height: 1.8; padding-bottom: 16px; }
 .about h2{ padding-top: 14px; }
+
+/* project cards */
+.project-card{ display: flex; flex-direction: column; }
+.project-card .btns{ margin-top: auto; }
+.project-card p{ margin-bottom: 0; }
+.skills span{
+  display: inline-block;
+  background: var(--code-line);
+  color: var(--accent);
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin: 3px;
+}
